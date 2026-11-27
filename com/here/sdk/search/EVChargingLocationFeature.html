@@ -129,12 +129,16 @@ loadScripts(document, 'script');</script>
 <div class="block"><a href="EVChargingLocation.html#getFacilityTypes()"><code>EVChargingLocation.getFacilityTypes()</code></a>, <a href="EVChargingLocation.html#getNearbyPlaces()"><code>EVChargingLocation.getNearbyPlaces()</code></a> and
  <a href="EVChargingLocation.html#hasMoreNearbyPlaces()"><code>EVChargingLocation.hasMoreNearbyPlaces()</code></a> will be returned.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="#TARIFFS" class="member-name-link">TARIFFS</a></code></div>
+<div class="col-first odd-row-color"><code><a href="#RELIABILITY" class="member-name-link">RELIABILITY</a></code></div>
 <div class="col-last odd-row-color">
+<div class="block">Includes reliability information for EVSEs and connector groups.</div>
+</div>
+<div class="col-first even-row-color"><code><a href="#TARIFFS" class="member-name-link">TARIFFS</a></code></div>
+<div class="col-last even-row-color">
 <div class="block"><a href="EVChargingConnectorGroup.html#tariffIndexes"><code>EVChargingConnectorGroup.tariffIndexes</code></a> will be returned.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="#TRUCK_RESTRICTIONS" class="member-name-link">TRUCK_RESTRICTIONS</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="#TRUCK_RESTRICTIONS" class="member-name-link">TRUCK_RESTRICTIONS</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block"><a href="EVChargingLocation.html#getTruckRestrictions()"><code>EVChargingLocation.getTruckRestrictions()</code></a> will be returned.</div>
 </div>
 </div>
@@ -240,6 +244,17 @@ the order they are declared.</div>
 <div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="EVChargingLocationFeature.html" title="enum class in com.here.sdk.search">EVChargingLocationFeature</a></span>&nbsp;<span class="element-name">NEARBY</span></div>
 <div class="block"><p><a href="EVChargingLocation.html#getFacilityTypes()"><code>EVChargingLocation.getFacilityTypes()</code></a>, <a href="EVChargingLocation.html#getNearbyPlaces()"><code>EVChargingLocation.getNearbyPlaces()</code></a> and
  <a href="EVChargingLocation.html#hasMoreNearbyPlaces()"><code>EVChargingLocation.hasMoreNearbyPlaces()</code></a> will be returned.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="RELIABILITY">
+<h3>RELIABILITY</h3>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="EVChargingLocationFeature.html" title="enum class in com.here.sdk.search">EVChargingLocationFeature</a></span>&nbsp;<span class="element-name">RELIABILITY</span></div>
+<div class="block"><p>Includes reliability information for EVSEs and connector groups.
+ <p>Reliability data is available through <a href="EVSEInfo.html#reliability"><code>EVSEInfo.reliability</code></a> and
+ <a href="EVChargingConnectorGroup.html#reliability"><code>EVChargingConnectorGroup.reliability</code></a>.
+ <p>Ignored unless <a href="#EVSES"><code>EVSES</code></a> or
+ <a href="#CONNECTOR_GROUPS"><code>CONNECTOR_GROUPS</code></a> is included.</div>
 </section>
 </li>
 </ul>

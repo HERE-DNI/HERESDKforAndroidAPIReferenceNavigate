@@ -115,23 +115,33 @@ loadScripts(document, 'script');</script>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
 <div id="method-summary-table">
-<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button><button id="method-summary-table-tab6" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab6', 3)" class="table-tab">Deprecated Methods</button></div>
 <div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
 <div class="summary-table three-column-summary">
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../core/threading/TaskHandle.html" title="interface in com.here.sdk.core.threading">TaskHandle</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#calculateRoute(com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitRouteOptions,com.here.sdk.routing.CalculateRouteCallback)" class="member-name-link">calculateRoute</a><wbr>(<a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;startingPoint,
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4 method-summary-table-tab6"><code><a href="../core/threading/TaskHandle.html" title="interface in com.here.sdk.core.threading">TaskHandle</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4 method-summary-table-tab6"><code><a href="#calculateRoute(com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitRouteOptions,com.here.sdk.routing.CalculateRouteCallback)" class="member-name-link">calculateRoute</a><wbr>(<a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;startingPoint,
  <a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;destination,
  <a href="TransitRouteOptions.html" title="class in com.here.sdk.routing">TransitRouteOptions</a>&nbsp;routeOptions,
  <a href="CalculateRouteCallback.html" title="interface in com.here.sdk.routing">CalculateRouteCallback</a>&nbsp;callback)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4 method-summary-table-tab6">
+<div class="block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment">Will be removed in v4.31.0.</div>
+</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="../core/threading/TaskHandle.html" title="interface in com.here.sdk.core.threading">TaskHandle</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#calculateRoute(com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitRouteOptions,com.here.sdk.routing.CalculateRouteResultCallback)" class="member-name-link">calculateRoute</a><wbr>(<a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;startingPoint,
+ <a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;destination,
+ <a href="TransitRouteOptions.html" title="class in com.here.sdk.routing">TransitRouteOptions</a>&nbsp;routeOptions,
+ <a href="CalculateRouteResultCallback.html" title="interface in com.here.sdk.routing">CalculateRouteResultCallback</a>&nbsp;callback)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Asynchronously calculates a public transit route from the origin to the destination.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#dispose()" class="member-name-link">dispose</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#dispose()" class="member-name-link">dispose</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Cancels pending requests and closes the background worker thread.</div>
 </div>
 </div>
@@ -189,7 +199,8 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="calculateRoute(com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitRouteOptions,com.here.sdk.routing.CalculateRouteCallback)">
 <h3>calculateRoute</h3>
-<div class="member-signature"><span class="annotations">@NonNull
+<div class="member-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>
+@NonNull
 </span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../core/threading/TaskHandle.html" title="interface in com.here.sdk.core.threading">TaskHandle</a></span>&nbsp;<span class="element-name">calculateRoute</span><wbr><span class="parameters">(@NonNull
  <a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;startingPoint,
  @NonNull
@@ -198,13 +209,41 @@ loadScripts(document, 'script');</script>
  <a href="TransitRouteOptions.html" title="class in com.here.sdk.routing">TransitRouteOptions</a>&nbsp;routeOptions,
  @NonNull
  <a href="CalculateRouteCallback.html" title="interface in com.here.sdk.routing">CalculateRouteCallback</a>&nbsp;callback)</span></div>
+<div class="deprecation-block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>calculateRouteResult</code> instead.</div>
+</div>
 <div class="block"><p>Asynchronously calculates a public transit route from the origin to the destination.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>startingPoint</code> - <p>Position of starting point.</dd>
 <dd><code>destination</code> - <p>Position of destination.</dd>
 <dd><code>routeOptions</code> - <p>Options for public transit route calculation.</dd>
-<dd><code>callback</code> - <p>Callback object that will be invoked after route calculation.
+<dd><code>callback</code> - <p>Object that will be invoked after route calculation.
+     It is always invoked on the main thread.</dd>
+<dt>Returns:</dt>
+<dd><p>Handle that will be used to manipulate the execution of the task.</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="calculateRoute(com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitRouteOptions,com.here.sdk.routing.CalculateRouteResultCallback)">
+<h3>calculateRoute</h3>
+<div class="member-signature"><span class="annotations">@NonNull
+</span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../core/threading/TaskHandle.html" title="interface in com.here.sdk.core.threading">TaskHandle</a></span>&nbsp;<span class="element-name">calculateRoute</span><wbr><span class="parameters">(@NonNull
+ <a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;startingPoint,
+ @NonNull
+ <a href="TransitWaypoint.html" title="class in com.here.sdk.routing">TransitWaypoint</a>&nbsp;destination,
+ @NonNull
+ <a href="TransitRouteOptions.html" title="class in com.here.sdk.routing">TransitRouteOptions</a>&nbsp;routeOptions,
+ @NonNull
+ <a href="CalculateRouteResultCallback.html" title="interface in com.here.sdk.routing">CalculateRouteResultCallback</a>&nbsp;callback)</span></div>
+<div class="block"><p>Asynchronously calculates a public transit route from the origin to the destination.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>startingPoint</code> - <p>Position of starting point.</dd>
+<dd><code>destination</code> - <p>Position of destination.</dd>
+<dd><code>routeOptions</code> - <p>Options for public transit route calculation.</dd>
+<dd><code>callback</code> - <p>Object that will be invoked after route calculation.
      It is always invoked on the main thread.</dd>
 <dt>Returns:</dt>
 <dd><p>Handle that will be used to manipulate the execution of the task.</dd>

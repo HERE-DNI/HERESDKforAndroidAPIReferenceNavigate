@@ -112,6 +112,11 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color">
 <div class="block">Outline color of the route part that lies behind of the current location.</div>
 </div>
+<div class="col-first odd-row-color"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>,<wbr><a href="RouteSectionStyle.html" title="class in com.here.sdk.navigation">RouteSectionStyle</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#relativeSectionStyles" class="member-name-link">relativeSectionStyles</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">Style overrides for individual route sections.</div>
+</div>
 </div>
 </section>
 </li>
@@ -129,6 +134,14 @@ loadScripts(document, 'script');</script>
  <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineBehind)</code></div>
 <div class="col-last even-row-color">
 <div class="block">Creates a new instance.</div>
+</div>
+<div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(com.here.sdk.core.Color,com.here.sdk.core.Color,com.here.sdk.core.Color,com.here.sdk.core.Color,com.here.sdk.core.Color)" class="member-name-link">RouteProgressColors</a><wbr>(<a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;ahead,
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;behind,
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;offRoad,
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineAhead,
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineBehind)</code></div>
+<div class="col-last odd-row-color">
+<div class="block">Creates a new instance with all colors specified.</div>
 </div>
 </div>
 </section>
@@ -191,6 +204,18 @@ loadScripts(document, 'script');</script>
 <div class="block"><p>Outline color of the route part that lies behind of the current location.</div>
 </section>
 </li>
+<li>
+<section class="detail" id="relativeSectionStyles">
+<h3>relativeSectionStyles</h3>
+<div class="member-signature"><span class="annotations">@Nullable
+</span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>,<wbr><a href="RouteSectionStyle.html" title="class in com.here.sdk.navigation">RouteSectionStyle</a>&gt;</span>&nbsp;<span class="element-name">relativeSectionStyles</span></div>
+<div class="block"><p>Style overrides for individual route sections.
+ Each override is identified by the section's index relative to the current section.
+ Use index 0 for the current section, index 1 for the next section, etc.
+ Only the styles for the specified sections are overriden. Otherwise the defaults are used.
+ When null, no section-level overrides are applied.</div>
+</section>
+</li>
 </ul>
 </section>
 </li>
@@ -210,11 +235,36 @@ loadScripts(document, 'script');</script>
  <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineAhead,
  @NonNull
  <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineBehind)</span></div>
-<div class="block"><p>Creates a new instance.</div>
+<div class="block"><p>Creates a new instance. <a href="#offRoad"><code>offRoad</code></a> is set to its default value
+ and <a href="#relativeSectionStyles"><code>relativeSectionStyles</code></a> is set to <code>null</code>.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>ahead</code> - <p>Color of the route part that lies ahead of the current location.</dd>
 <dd><code>behind</code> - <p>Color of the route part that lies behind of the current location.</dd>
+<dd><code>outlineAhead</code> - <p>Outline color of the route part that lies ahead of the current location.</dd>
+<dd><code>outlineBehind</code> - <p>Outline color of the route part that lies behind of the current location.</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(com.here.sdk.core.Color,com.here.sdk.core.Color,com.here.sdk.core.Color,com.here.sdk.core.Color,com.here.sdk.core.Color)">
+<h3>RouteProgressColors</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">RouteProgressColors</span><wbr><span class="parameters">(@NonNull
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;ahead,
+ @NonNull
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;behind,
+ @NonNull
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;offRoad,
+ @NonNull
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineAhead,
+ @NonNull
+ <a href="../core/Color.html" title="class in com.here.sdk.core">Color</a>&nbsp;outlineBehind)</span></div>
+<div class="block"><p>Creates a new instance with all colors specified. <a href="#relativeSectionStyles"><code>relativeSectionStyles</code></a> is set to <code>null</code>.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>ahead</code> - <p>Color of the route part that lies ahead of the current location.</dd>
+<dd><code>behind</code> - <p>Color of the route part that lies behind of the current location.</dd>
+<dd><code>offRoad</code> - <p>Color of the dashed line between the map-matched and the off-road destinations.</dd>
 <dd><code>outlineAhead</code> - <p>Outline color of the route part that lies ahead of the current location.</dd>
 <dd><code>outlineBehind</code> - <p>Outline color of the route part that lies behind of the current location.</dd>
 </dl>

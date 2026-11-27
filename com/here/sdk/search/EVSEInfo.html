@@ -137,14 +137,19 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color">
 <div class="block">A number or string printed on the outside of the EVSE for visual identification.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="../ev/EVSEState.html" title="enum class in com.here.sdk.ev">EVSEState</a></code></div>
-<div class="col-second odd-row-color"><code><a href="#status" class="member-name-link">status</a></code></div>
+<div class="col-first odd-row-color"><code><a href="EVReliability.html" title="class in com.here.sdk.search">EVReliability</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#reliability" class="member-name-link">reliability</a></code></div>
 <div class="col-last odd-row-color">
+<div class="block">Reliability information for EVSE.</div>
+</div>
+<div class="col-first even-row-color"><code><a href="../ev/EVSEState.html" title="enum class in com.here.sdk.ev">EVSEState</a></code></div>
+<div class="col-second even-row-color"><code><a href="#status" class="member-name-link">status</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Status of the EVSE.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
-<div class="col-second even-row-color"><code><a href="#uid" class="member-name-link">uid</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#uid" class="member-name-link">uid</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Uniquely identifies the EVSE within the CPOs platform (and suboperator platforms).</div>
 </div>
 </div>
@@ -287,6 +292,18 @@ loadScripts(document, 'script');</script>
 <div class="member-signature"><span class="annotations">@NonNull
 </span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../ev/EVSEPaymentSupport.html" title="enum class in com.here.sdk.ev">EVSEPaymentSupport</a>&gt;</span>&nbsp;<span class="element-name">paymentSupports</span></div>
 <div class="block"><p>List of payment support functionalities on EVSE for ad-hoc customers (without pre-registration).</div>
+</section>
+</li>
+<li>
+<section class="detail" id="reliability">
+<h3>reliability</h3>
+<div class="member-signature"><span class="annotations">@Nullable
+</span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="EVReliability.html" title="class in com.here.sdk.search">EVReliability</a></span>&nbsp;<span class="element-name">reliability</span></div>
+<div class="block"><p>Reliability information for EVSE.
+ This property is set only when data is available and when
+ <code>EVSearchOptions.additional_features</code> include either <code>EVChargingLocationFeature.EVSES</code>
+ or <code>EVChargingLocationFeature.CONNECTOR_GROUPS</code>, otherwise <code>null</code>.
+ <strong>Note:</strong> Only participants of the closed-alpha group can get access from HERE to use this feature.</div>
 </section>
 </li>
 </ul>

@@ -90,12 +90,12 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color"><code>long</code></div>
 <div class="col-second even-row-color"><code><a href="#desiredIntervalMilliseconds" class="member-name-link">desiredIntervalMilliseconds</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">Desired interval for position updates in milliseconds.</div>
+<div class="block">Requested interval between position updates, in milliseconds.</div>
 </div>
 <div class="col-first odd-row-color"><code>long</code></div>
 <div class="col-second odd-row-color"><code><a href="#smallestIntervalMilliseconds" class="member-name-link">smallestIntervalMilliseconds</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">Smallest allowed interval for position updates in milliseconds.</div>
+<div class="block">Requested minimum interval between position updates, in milliseconds.</div>
 </div>
 </div>
 </section>
@@ -137,26 +137,38 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="desiredIntervalMilliseconds">
 <h3>desiredIntervalMilliseconds</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">desiredIntervalMilliseconds</span></div>
-<div class="block"><p>Desired interval for position updates in milliseconds. This interval
- is not guaranteed.
- Default interval is 30 seconds.</div>
+<div class="block"><p>Requested interval between position updates, in milliseconds.
+ This value is treated as a request to the underlying positioning system.
+ <p>The actual interval between updates may vary
+ depending on the platform, device, operating system, and positioning
+ conditions.
+ It is not guaranteed to match the configured value.
+ <p>Minimum value: 100 ms.
+ No SDK-defined maximum value.
+ <p>The SDK ensures that <a href="#desiredIntervalMilliseconds"><code>desiredIntervalMilliseconds</code></a>
+ is greater than or equal to
+ <a href="#smallestIntervalMilliseconds"><code>smallestIntervalMilliseconds</code></a>.
+ <p>Default value: 30 seconds.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="smallestIntervalMilliseconds">
 <h3>smallestIntervalMilliseconds</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">smallestIntervalMilliseconds</span></div>
-<div class="block"><p>Smallest allowed interval for position updates in milliseconds.  It is
- guaranteed that positions are not provided more often than this value.
- Smallest interval could be used for throttling position updates, e.g.
- when each position update triggers CPU intensive calculations in the
- client application. This value is used as a minimum update interval
- when requesting GNSS location updates from the operating system.
- When hdEnabled is set to <code>true</code> in SatellitePositioningOptions, the
- smallest_interval_milliseconds value has a limited range. The SDK will
- adjust the value to allow location updates with a frequency of 1Hz to
- 10Hz (1000 ms to 100 ms, respectively).
- Default interval is 900 milliseconds.</div>
+<div class="block"><p>Requested minimum interval between position updates, in milliseconds.
+ This value can be used to limit the frequency of updates delivered to
+ the application and is passed to the operating system when requesting
+ GNSS location updates.
+ <p>The actual interval between updates may vary
+ depending on the platform, device, operating system, and positioning
+ conditions.
+ It is not guaranteed to match the configured value.
+ <p>Minimum value: 100 ms.
+ No SDK-defined maximum value.
+ <p>When <a href="SatellitePositioningOptions.html#hdEnabled"><code>SatellitePositioningOptions.hdEnabled</code></a> is set to true, the SDK
+ constrains <a href="#smallestIntervalMilliseconds"><code>smallestIntervalMilliseconds</code></a> to the
+ range 100 ms to 1000 ms.
+ <p>Default value: 900 ms.</div>
 </section>
 </li>
 </ul>

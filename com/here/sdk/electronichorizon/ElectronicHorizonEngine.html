@@ -182,7 +182,7 @@ loadScripts(document, 'script');</script>
 <dd><code>options</code> - <p>The <a href="ElectronicHorizonOptions.html" title="class in com.here.sdk.electronichorizon"><code>ElectronicHorizonOptions</code></a> instance that configures how the electronic horizon is calculated, including look-ahead distances.</dd>
 <dd><code>transportMode</code> - <p>The <a href="../transport/TransportMode.html" title="enum class in com.here.sdk.transport"><code>TransportMode</code></a> that is used when building the electronic horizon paths.</dd>
 <dd><code>route</code> - <p>The <a href="../routing/Route.html" title="class in com.here.sdk.routing"><code>Route</code></a> that improves the calculation of the most-preferred path (MPP).
-     If <code>null</code> is passed, the most-preferred path can deviate from the route.</dd>
+     If the list is empty, no segment-ID route is set and the most-preferred path can deviate.</dd>
 <dt>Throws:</dt>
 <dd><code><a href="../core/errors/InstantiationErrorException.html" title="class in com.here.sdk.core.errors">InstantiationErrorException</a></code> - <p><a href="../core/errors/InstantiationErrorException.html" title="class in com.here.sdk.core.errors"><code>InstantiationErrorException</code></a> If the electronic horizon engine cannot be created.</dd>
 </dl>

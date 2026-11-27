@@ -78,7 +78,7 @@ loadScripts(document, 'script');</script>
 <hr>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">LocationSimulatorOptions</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block"><p>Options to specify how the location simulator will behave.</div>
+<div class="block"><p>Configures <a href="LocationSimulator.html" title="class in com.here.sdk.navigation"><code>LocationSimulator</code></a> playback.</div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -94,24 +94,24 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color"><code>boolean</code></div>
 <div class="col-second even-row-color"><code><a href="#calculateBearingWhenMissing" class="member-name-link">calculateBearingWhenMissing</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">When enabled and bearing is not present in a GPX track point, it is calculated from the
- coordinates of adjacent track points.</div>
+<div class="block">When enabled and bearing is not present in a GPX track point, <a href="LocationSimulator.html" title="class in com.here.sdk.navigation"><code>LocationSimulator</code></a> calculates
+ it from adjacent track points.</div>
 </div>
 <div class="col-first odd-row-color"><code><a href="../../time/Duration.html" title="class in com.here.time">Duration</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#notificationInterval" class="member-name-link">notificationInterval</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">Interval between notifications.</div>
+<div class="block">Sets the interval between route location updates.</div>
 </div>
 <div class="col-first even-row-color"><code>double</code></div>
 <div class="col-second even-row-color"><code><a href="#speedFactor" class="member-name-link">speedFactor</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">A factor to scale the speed.</div>
+<div class="block">Scales playback speed.</div>
 </div>
 <div class="col-first odd-row-color"><code>boolean</code></div>
 <div class="col-second odd-row-color"><code><a href="#useDefaultSpeedWhenMissing" class="member-name-link">useDefaultSpeedWhenMissing</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">When enabled, the default speed from <a href="GPXOptions.html" title="class in com.here.sdk.navigation"><code>GPXOptions</code></a> is used for GPX track
- points that do not contain a speed value.</div>
+<div class="block">Fills missing <a href="../core/Location.html#speedInMetersPerSecond"><code>Location.speedInMetersPerSecond</code></a> values during GPX playback
+ with the track's default speed, configured via <a href="GPXOptions.html#speedInMetersPerSecond"><code>GPXOptions.speedInMetersPerSecond</code></a>.</div>
 </div>
 </div>
 </section>
@@ -126,7 +126,7 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">LocationSimulatorOptions</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new instance of this class.</div>
+<div class="block">Creates simulation options.</div>
 </div>
 </div>
 </section>
@@ -169,14 +169,11 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="speedFactor">
 <h3>speedFactor</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">speedFactor</span></div>
-<div class="block"><p>A factor to scale the speed.
- Useful to speed up (or down) the simulation.
- By default, the speed factor is 1.0, which is equal to the speed that one normally drives along
- each route segment without taking into account any traffic-related constraints.
- The default speed may vary based on the road geometry, road condition and other statistical
- data.
- Values above 1.0 will increase the speed, values below 1.0 will reduce the speed.
- For example, a value of 2.0 will double the speed.</div>
+<div class="block"><p>Scales playback speed. Defaults to 1.0; 2.0 doubles the speed and 0.5 halves it.
+ For routes, 1.0 uses each span's base speed without accounting for traffic. Base speeds
+ depend on road geometry, road conditions, and statistical data.
+ Must be finite and greater than 0; otherwise, <a href="LocationSimulator.html" title="class in com.here.sdk.navigation"><code>LocationSimulator</code></a> instantiation fails.
+ To change this value during playback, call <a href="LocationSimulator.html#setOptions(com.here.sdk.navigation.LocationSimulatorOptions)"><code>LocationSimulator.setOptions(com.here.sdk.navigation.LocationSimulatorOptions)</code></a>.</div>
 </section>
 </li>
 <li>
@@ -184,28 +181,30 @@ loadScripts(document, 'script');</script>
 <h3>notificationInterval</h3>
 <div class="member-signature"><span class="annotations">@NonNull
 </span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="../../time/Duration.html" title="class in com.here.time">Duration</a></span>&nbsp;<span class="element-name">notificationInterval</span></div>
-<div class="block"><p>Interval between notifications.
- Defaults to 1 second.
- <p>Values less than 1 ms are not acceptable and the interval is raised to this minimum in object constructors.
- <p>Note: This value does not affect <code>LocationSimulator</code> when created with a <code>GPXTrack</code>.</div>
+<div class="block"><p>Sets the interval between route location updates. Defaults to 1 second.
+ <p>Values below 1 ms are raised to 1 ms.
+ To change this value during playback, call <a href="LocationSimulator.html#setOptions(com.here.sdk.navigation.LocationSimulatorOptions)"><code>LocationSimulator.setOptions(com.here.sdk.navigation.LocationSimulatorOptions)</code></a>.
+ <p>Does not affect GPX playback, which uses the track's timing instead.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="useDefaultSpeedWhenMissing">
 <h3>useDefaultSpeedWhenMissing</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">useDefaultSpeedWhenMissing</span></div>
-<div class="block"><p>When enabled, the default speed from <a href="GPXOptions.html" title="class in com.here.sdk.navigation"><code>GPXOptions</code></a> is used for GPX track
- points that do not contain a speed value. When disabled, the speed remains unset (null).</div>
+<div class="block"><p>Fills missing <a href="../core/Location.html#speedInMetersPerSecond"><code>Location.speedInMetersPerSecond</code></a> values during GPX playback
+ with the track's default speed, configured via <a href="GPXOptions.html#speedInMetersPerSecond"><code>GPXOptions.speedInMetersPerSecond</code></a>.
+ Defaults to false, leaving missing speeds unset (<code>null</code>). Existing speeds
+ are unchanged. This option affects reported speed only, not playback timing.</div>
 </section>
 </li>
 <li>
 <section class="detail" id="calculateBearingWhenMissing">
 <h3>calculateBearingWhenMissing</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">calculateBearingWhenMissing</span></div>
-<div class="block"><p>When enabled and bearing is not present in a GPX track point, it is calculated from the
- coordinates of adjacent track points. When disabled, the bearing remains unset (null).
- Note: Even when disabled, the last known bearing is preserved for stationary points
- to avoid null-bearing glitches in the map matcher.</div>
+<div class="block"><p>When enabled and bearing is not present in a GPX track point, <a href="LocationSimulator.html" title="class in com.here.sdk.navigation"><code>LocationSimulator</code></a> calculates
+ it from adjacent track points. When disabled, the bearing remains unset
+ (<code>null</code>). The last known bearing is preserved for stationary points to avoid
+ null-bearing glitches in the map matcher.</div>
 </section>
 </li>
 </ul>
@@ -220,7 +219,8 @@ loadScripts(document, 'script');</script>
 <section class="detail" id="&lt;init&gt;()">
 <h3>LocationSimulatorOptions</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">LocationSimulatorOptions</span>()</div>
-<div class="block"><p>Creates a new instance of this class.</div>
+<div class="block"><p>Creates simulation options.
+ <p>Offline availability: This property is available online and offline.</div>
 </section>
 </li>
 </ul>

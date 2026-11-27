@@ -113,32 +113,36 @@ loadScripts(document, 'script');</script>
 <div class="col-last odd-row-color">
 <div class="block">Specifies the endpoint URL for a map catalog.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="#ISOLINE_ROUTING_ENGINE" class="member-name-link">ISOLINE_ROUTING_ENGINE</a></code></div>
+<div class="col-first even-row-color"><code><a href="#EVCP_SEARCH_ENGINE" class="member-name-link">EVCP_SEARCH_ENGINE</a></code></div>
 <div class="col-last even-row-color">
+<div class="block">Indicates a <code>EVSearchEngine</code> endpoint.</div>
+</div>
+<div class="col-first odd-row-color"><code><a href="#ISOLINE_ROUTING_ENGINE" class="member-name-link">ISOLINE_ROUTING_ENGINE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Indicates a <code>IsolineRoutingEngine</code> endpoint.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="#MATRIX_ROUTING_ENGINE" class="member-name-link">MATRIX_ROUTING_ENGINE</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code><a href="#MATRIX_ROUTING_ENGINE" class="member-name-link">MATRIX_ROUTING_ENGINE</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Indicates a <code>MatrixRoutingEngine</code> endpoint.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="#RASTER_TILE_SERVICE" class="member-name-link">RASTER_TILE_SERVICE</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="#RASTER_TILE_SERVICE" class="member-name-link">RASTER_TILE_SERVICE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Indicates a <code>Raster Tile API</code> endpoint.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="#ROUTING_ENGINE" class="member-name-link">ROUTING_ENGINE</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code><a href="#ROUTING_ENGINE" class="member-name-link">ROUTING_ENGINE</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Indicates a <code>RoutingEngine</code> endpoint.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="#SEARCH_ENGINE" class="member-name-link">SEARCH_ENGINE</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="#SEARCH_ENGINE" class="member-name-link">SEARCH_ENGINE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Indicates a <code>SearchEngine</code> endpoint.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="#TRAFFIC_DATA" class="member-name-link">TRAFFIC_DATA</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code><a href="#TRAFFIC_DATA" class="member-name-link">TRAFFIC_DATA</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Indicates a <code>Traffic Data</code> endpoint.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="#TRAFFIC_VECTOR_TILE_SERVICE" class="member-name-link">TRAFFIC_VECTOR_TILE_SERVICE</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="#TRAFFIC_VECTOR_TILE_SERVICE" class="member-name-link">TRAFFIC_VECTOR_TILE_SERVICE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Indicates a <code>Traffic Vector Tile API</code> endpoint.</div>
 </div>
 </div>
@@ -296,6 +300,18 @@ the order they are declared.</div>
  The endpoint names for this engine are &quot;v8/matrix&quot;. A valid base string value
  could look like &quot;www.my-company.com&quot;. An example of the resulting URL for the first
  endpoint looks like this: &quot;https://www.my-company.com/v8/matrix&quot; appended with
+ query data. You need to ensure that the provided base URL supports all required endpoints.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="EVCP_SEARCH_ENGINE">
+<h3>EVCP_SEARCH_ENGINE</h3>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="EngineBaseURL.html" title="enum class in com.here.sdk.core.engine">EngineBaseURL</a></span>&nbsp;<span class="element-name">EVCP_SEARCH_ENGINE</span></div>
+<div class="block"><p>Indicates a <code>EVSearchEngine</code> endpoint.
+ Note that the provided string value will replace the base URL.
+ The endpoint names for this engine are &quot;v3/locations&quot;. A valid base string value
+ could look like &quot;www.my-company.com&quot;. An example of the resulting URL for the first
+ endpoint looks like this: &quot;https://www.my-company.com/v3/locations&quot; appended with
  query data. You need to ensure that the provided base URL supports all required endpoints.</div>
 </section>
 </li>

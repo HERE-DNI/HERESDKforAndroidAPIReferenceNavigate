@@ -115,6 +115,10 @@ loadScripts(document, 'script');</script>
 <div class="col-last odd-row-color">
 <div class="deprecation-comment"><p>Will be removed in v4.29.0. Use the <code>WarningListener</code> implementation instead.</div>
 </div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/CalculateRouteCallback.html" title="interface in com.here.sdk.routing">com.here.sdk.routing.CalculateRouteCallback</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>CalculateRouteResultCallback</code> instead.</div>
+</div>
 </div>
 </div>
 </li>
@@ -803,13 +807,73 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color">
 <div class="deprecation-comment"><p>Will be removed in v4.29.0. Use the <code>WarnerEngine.setWarningNotificationDistances()</code> method instead.</div>
 </div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/CalculateRouteCallback.html#onRouteCalculated(com.here.sdk.routing.RoutingError,java.util.List)">com.here.sdk.routing.CalculateRouteCallback.onRouteCalculated<wbr>(RoutingError, List&lt;Route&gt;)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>CalculateRouteResultCallback</code> instead.</div>
+</div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/OfflineRoutingEngine.html#calculateRoute(java.util.List,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.OfflineRoutingEngine.calculateRoute<wbr>(List&lt;Waypoint&gt;, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>calculateRouteWithRoutingOptionsResult</code> instead.</div>
+</div>
 <div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/OfflineRoutingEngine.html#importRoute(com.here.sdk.routing.RouteHandle,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.OfflineRoutingEngine.importRoute<wbr>(RouteHandle, RoutingOptions, CalculateRouteCallback)</a></div>
 <div class="col-last odd-row-color">
 <div class="deprecation-comment"><p>Will be removed in v4.31.0 Use the <code>importRouteFromRouteHandleWithRoutingOptions</code> method instead.</div>
 </div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/OfflineRoutingEngine.html#importRouteFromRouteHandleWithRoutingOptions(com.here.sdk.routing.RouteHandle,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.OfflineRoutingEngine.importRouteFromRouteHandleWithRoutingOptions<wbr>(RouteHandle, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>importRouteFromRouteHandleWithRoutingOptionsResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/OfflineRoutingEngine.html#refreshRoute(com.here.sdk.routing.RefreshRouteParameters,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.OfflineRoutingEngine.refreshRoute<wbr>(RefreshRouteParameters, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use refreshRouteWithRouteHandleAndRefreshRouteParametersResult instead.</div>
+</div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/OfflineRoutingEngine.html#returnToRoute(com.here.sdk.routing.Route,com.here.sdk.routing.Waypoint,int,int,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.OfflineRoutingEngine.returnToRoute<wbr>(Route, Waypoint, int, int, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>returnToRouteWithTraveledDistanceResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#calculateRoute(java.util.List,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.calculateRoute<wbr>(List&lt;Waypoint&gt;, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>calculateRouteWithRoutingOptionsResult</code> instead.</div>
+</div>
 <div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#importRoute(com.here.sdk.routing.RouteHandle,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.importRoute<wbr>(RouteHandle, RoutingOptions, CalculateRouteCallback)</a></div>
 <div class="col-last even-row-color">
 <div class="deprecation-comment"><p>Will be removed in v4.31.0 Use the <code>importRouteFromRouteHandleWithRoutingOptions</code> method instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#importRoute(java.util.List,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.importRoute<wbr>(List&lt;Location&gt;, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>importRouteWithRoutingOptionsResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#importRoute(java.util.List,java.util.List,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.importRoute<wbr>(List&lt;Location&gt;, List&lt;RouteStop&gt;, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>importRouteWithStopsAndRoutingOptionsResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#importRouteFromRouteHandleWithRoutingOptions(com.here.sdk.routing.RouteHandle,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.importRouteFromRouteHandleWithRoutingOptions<wbr>(RouteHandle, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>importRouteFromRouteHandleWithRoutingOptionsResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#refreshRoute(com.here.sdk.routing.RefreshRouteParameters,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.refreshRoute<wbr>(RefreshRouteParameters, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>refreshRouteWithRouteHandleAndRefreshRouteParametersResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/RoutingEngine.html#returnToRoute(com.here.sdk.routing.Route,com.here.sdk.routing.Waypoint,int,int,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingEngine.returnToRoute<wbr>(Route, Waypoint, int, int, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>returnToRouteWithTraveledDistanceResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/RoutingInterface.html#calculateRoute(java.util.List,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingInterface.calculateRoute<wbr>(List&lt;Waypoint&gt;, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>calculateRouteWithRoutingOptionsResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/RoutingInterface.html#importRouteFromRouteHandleWithRoutingOptions(com.here.sdk.routing.RouteHandle,com.here.sdk.routing.RoutingOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingInterface.importRouteFromRouteHandleWithRoutingOptions<wbr>(RouteHandle, RoutingOptions, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>importRouteFromRouteHandleWithRoutingOptionsResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name even-row-color"><a href="com/here/sdk/routing/RoutingInterface.html#returnToRoute(com.here.sdk.routing.Route,com.here.sdk.routing.Waypoint,int,int,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.RoutingInterface.returnToRoute<wbr>(Route, Waypoint, int, int, CalculateRouteCallback)</a></div>
+<div class="col-last even-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>returnToRouteWithTraveledDistanceResult</code> instead.</div>
+</div>
+<div class="col-summary-item-name odd-row-color"><a href="com/here/sdk/routing/TransitRoutingEngine.html#calculateRoute(com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitWaypoint,com.here.sdk.routing.TransitRouteOptions,com.here.sdk.routing.CalculateRouteCallback)">com.here.sdk.routing.TransitRoutingEngine.calculateRoute<wbr>(TransitWaypoint, TransitWaypoint, TransitRouteOptions, CalculateRouteCallback)</a></div>
+<div class="col-last odd-row-color">
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>calculateRouteResult</code> instead.</div>
 </div>
 </div>
 </div>

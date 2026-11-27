@@ -124,6 +124,14 @@ loadScripts(document, 'script');</script>
 <div class="block">Interface used to change implement different
  camera behaviors.</div>
 </div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="CameraBehaviorConfigurator.html" title="class in com.here.sdk.navigation">CameraBehaviorConfigurator</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">Entry point that provides recommended JSON configurations for camera behaviors.</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab3"><a href="CameraBehaviorConfigurator.ScreenOrientation.html" title="enum class in com.here.sdk.navigation">CameraBehaviorConfigurator.ScreenOrientation</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab3">
+<div class="block">Orientation of the view that a configuration is optimized for.</div>
+</div>
 <div class="col-first odd-row-color class-summary class-summary-tab1"><a href="CameraHdTransition.html" title="interface in com.here.sdk.navigation">CameraHdTransition</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab1">
 <div class="block">Interface used to implement HD roads support
@@ -288,11 +296,12 @@ loadScripts(document, 'script');</script>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="LocationSimulator.html" title="class in com.here.sdk.navigation">LocationSimulator</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
-<div class="block">Use the <code>LocationSimulator</code> to generate locations along a route or a GPX document.</div>
+<div class="block">Generates location updates along a <a href="../routing/Route.html" title="class in com.here.sdk.routing"><code>Route</code></a> or <a href="GPXTrack.html" title="class in com.here.sdk.navigation"><code>GPXTrack</code></a> for the registered
+ <a href="../core/LocationListener.html" title="interface in com.here.sdk.core"><code>LocationListener</code></a>.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="LocationSimulatorOptions.html" title="class in com.here.sdk.navigation">LocationSimulatorOptions</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
-<div class="block">Options to specify how the location simulator will behave.</div>
+<div class="block">Configures <a href="LocationSimulator.html" title="class in com.here.sdk.navigation"><code>LocationSimulator</code></a> playback.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="LowSpeedZoneWarning.html" title="class in com.here.sdk.navigation">LowSpeedZoneWarning</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
@@ -499,135 +508,143 @@ loadScripts(document, 'script');</script>
 <div class="block">This interface should be implemented in order to receive notifications
  about the route progress from <a href="Navigator.html" title="class in com.here.sdk.navigation"><code>Navigator</code></a>.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="SafetyCameraType.html" title="enum class in com.here.sdk.navigation">SafetyCameraType</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab3">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="RouteSectionStyle.html" title="class in com.here.sdk.navigation">RouteSectionStyle</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">Colors used to render a route's <a href="../routing/Section.html" title="class in com.here.sdk.routing"><code>Section</code></a>.</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab3"><a href="SafetyCameraType.html" title="enum class in com.here.sdk.navigation">SafetyCameraType</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab3">
 <div class="block">Indicates the type of the safety camera.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SafetyCameraWarning.html" title="class in com.here.sdk.navigation">SafetyCameraWarning</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SafetyCameraWarning.html" title="class in com.here.sdk.navigation">SafetyCameraWarning</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">A class that provides safety camera warning information.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab1"><a href="SafetyCameraWarningListener.html" title="interface in com.here.sdk.navigation">SafetyCameraWarningListener</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab1">Deprecated.
-<div class="deprecation-comment">Will be removed in v4.29.0.</div>
-</div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SafetyCameraWarningOptions.html" title="class in com.here.sdk.navigation">SafetyCameraWarningOptions</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
-<div class="block">Safety camera warning options.</div>
-</div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SchoolZoneWarning.html" title="class in com.here.sdk.navigation">SchoolZoneWarning</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
-<div class="block">A school zone warning which notifies about a school zone presence on road with a speed limit
- different than the default speed limit applicable for cars.</div>
-</div>
-<div class="col-first even-row-color class-summary class-summary-tab1"><a href="SchoolZoneWarningListener.html" title="interface in com.here.sdk.navigation">SchoolZoneWarningListener</a></div>
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="SafetyCameraWarningListener.html" title="interface in com.here.sdk.navigation">SafetyCameraWarningListener</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab1">Deprecated.
 <div class="deprecation-comment">Will be removed in v4.29.0.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SchoolZoneWarningOptions.html" title="class in com.here.sdk.navigation">SchoolZoneWarningOptions</a></div>
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SafetyCameraWarningOptions.html" title="class in com.here.sdk.navigation">SafetyCameraWarningOptions</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="block">Safety camera warning options.</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SchoolZoneWarning.html" title="class in com.here.sdk.navigation">SchoolZoneWarning</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="block">A school zone warning which notifies about a school zone presence on road with a speed limit
+ different than the default speed limit applicable for cars.</div>
+</div>
+<div class="col-first odd-row-color class-summary class-summary-tab1"><a href="SchoolZoneWarningListener.html" title="interface in com.here.sdk.navigation">SchoolZoneWarningListener</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab1">Deprecated.
+<div class="deprecation-comment">Will be removed in v4.29.0.</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SchoolZoneWarningOptions.html" title="class in com.here.sdk.navigation">SchoolZoneWarningOptions</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">School zone warning options.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SectionProgress.html" title="class in com.here.sdk.navigation">SectionProgress</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SectionProgress.html" title="class in com.here.sdk.navigation">SectionProgress</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">Indicates a user's progress along a <a href="../routing/Section.html" title="class in com.here.sdk.routing"><code>Section</code></a>.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpatialAudioCuePanning.html" title="class in com.here.sdk.navigation">SpatialAudioCuePanning</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpatialAudioCuePanning.html" title="class in com.here.sdk.navigation">SpatialAudioCuePanning</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">Use the <a href="SpatialAudioCuePanning.html" title="class in com.here.sdk.navigation"><code>SpatialAudioCuePanning</code></a> to notify each of the azimuths which compose a spatial audio
  trajectory along the audio cue.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab1"><a href="SpatialAudioCuePanning.SpatialAzimuthCallback.html" title="interface in com.here.sdk.navigation">SpatialAudioCuePanning.SpatialAzimuthCallback</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="col-first odd-row-color class-summary class-summary-tab1"><a href="SpatialAudioCuePanning.SpatialAzimuthCallback.html" title="interface in com.here.sdk.navigation">SpatialAudioCuePanning.SpatialAzimuthCallback</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab1">
 <div class="block">Called once <code>startAngularPanning()</code> starts.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpatialNotificationDetails.html" title="class in com.here.sdk.navigation">SpatialNotificationDetails</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpatialNotificationDetails.html" title="class in com.here.sdk.navigation">SpatialNotificationDetails</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">This class provides all the information for a spatial text notification, including the
  maneuver data and extra data which is required to set the direction of spatialization
  of the audio cue.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpatialTrajectoryData.html" title="class in com.here.sdk.navigation">SpatialTrajectoryData</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpatialTrajectoryData.html" title="class in com.here.sdk.navigation">SpatialTrajectoryData</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">This struct provides all the information regarding an angular panning element, including the panning angle
  and whether or not it is the last element on the spatial audio trajectory.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpeedBasedCameraBehavior.html" title="class in com.here.sdk.navigation">SpeedBasedCameraBehavior</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpeedBasedCameraBehavior.html" title="class in com.here.sdk.navigation">SpeedBasedCameraBehavior</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">Use this class to follow the current location of the user, zooming in and out and changing
  camera tilt according to the current speed.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpeedBasedCameraBehavior.ProfileValue.html" title="class in com.here.sdk.navigation">SpeedBasedCameraBehavior.ProfileValue</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpeedBasedCameraBehavior.ProfileValue.html" title="class in com.here.sdk.navigation">SpeedBasedCameraBehavior.ProfileValue</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">A single profile value which indicates the speed range in which it applies to its zoom and
  tilt configuration.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpeedLimit.html" title="class in com.here.sdk.navigation">SpeedLimit</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpeedLimit.html" title="class in com.here.sdk.navigation">SpeedLimit</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">Represents the speed limit of the current road.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab1"><a href="SpeedLimitListener.html" title="interface in com.here.sdk.navigation">SpeedLimitListener</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="col-first odd-row-color class-summary class-summary-tab1"><a href="SpeedLimitListener.html" title="interface in com.here.sdk.navigation">SpeedLimitListener</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab1">
 <div class="block">This interface
  should be implemented in order to receive the speed limit of the current road.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpeedLimitOffset.html" title="class in com.here.sdk.navigation">SpeedLimitOffset</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpeedLimitOffset.html" title="class in com.here.sdk.navigation">SpeedLimitOffset</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">A class that represents two separate speed limit offsets for higher and lower speed limits.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab1"><a href="SpeedWarningListener.html" title="interface in com.here.sdk.navigation">SpeedWarningListener</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab1">
+<div class="col-first odd-row-color class-summary class-summary-tab1"><a href="SpeedWarningListener.html" title="interface in com.here.sdk.navigation">SpeedWarningListener</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab1">
 <div class="block">This interface should be implemented in order to receive notifications
  when a speed limit on a road is exceeded or driving speed is restored back to normal.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SpeedWarningOptions.html" title="class in com.here.sdk.navigation">SpeedWarningOptions</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="SpeedWarningOptions.html" title="class in com.here.sdk.navigation">SpeedWarningOptions</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">A class that contains all options to be used for the speed limit warnings.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab3"><a href="SpeedWarningStatus.html" title="enum class in com.here.sdk.navigation">SpeedWarningStatus</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab3">
+<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="SpeedWarningStatus.html" title="enum class in com.here.sdk.navigation">SpeedWarningStatus</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab3">
 <div class="block">This enum represents the status of the speed warning feature.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="TextNotificationType.html" title="enum class in com.here.sdk.navigation">TextNotificationType</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab3">
+<div class="col-first even-row-color class-summary class-summary-tab3"><a href="TextNotificationType.html" title="enum class in com.here.sdk.navigation">TextNotificationType</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab3">
 <div class="block">Different types of text notifications.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab3"><a href="TimingProfile.html" title="enum class in com.here.sdk.navigation">TimingProfile</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab3">
+<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="TimingProfile.html" title="enum class in com.here.sdk.navigation">TimingProfile</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab3">
 <div class="block">Identifies the timing profile used for emitting notifications and warnings.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TollBooth.html" title="class in com.here.sdk.navigation">TollBooth</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TollBooth.html" title="class in com.here.sdk.navigation">TollBooth</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">A class that provides information of a toll stop.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TollBoothLane.html" title="class in com.here.sdk.navigation">TollBoothLane</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TollBoothLane.html" title="class in com.here.sdk.navigation">TollBoothLane</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">A class that provides information for a toll booth.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab3"><a href="TollCollectionMethod.html" title="enum class in com.here.sdk.navigation">TollCollectionMethod</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab3">
+<div class="col-first even-row-color class-summary class-summary-tab3"><a href="TollCollectionMethod.html" title="enum class in com.here.sdk.navigation">TollCollectionMethod</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab3">
 <div class="block">Available payment methods.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TollStop.html" title="class in com.here.sdk.navigation">TollStop</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TollStop.html" title="class in com.here.sdk.navigation">TollStop</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">A class that provides information for a toll stop with multiple toll booths.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab1"><a href="TollStopWarningListener.html" title="interface in com.here.sdk.navigation">TollStopWarningListener</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab1">Deprecated.
+<div class="col-first even-row-color class-summary class-summary-tab1"><a href="TollStopWarningListener.html" title="interface in com.here.sdk.navigation">TollStopWarningListener</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab1">Deprecated.
 <div class="deprecation-comment">Will be removed in v4.29.0.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">Use this class to follow a moving target.</div>
 </div>
-<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.DynamicSpeedOptions.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior.DynamicSpeedOptions</a></div>
-<div class="col-last odd-row-color class-summary class-summary-tab2">
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.DynamicSpeedOptions.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior.DynamicSpeedOptions</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">Defines the animation speed of camera attributes, how quickly they move
  toward their target values.</div>
 </div>
-<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.FunctionalRoadClassZoomPolicyOptions.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior.FunctionalRoadClassZoomPolicyOptions</a></div>
-<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.FunctionalRoadClassZoomPolicyOptions.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior.FunctionalRoadClassZoomPolicyOptions</a></div>
+<div class="col-last odd-row-color class-summary class-summary-tab2">
 <div class="block">Configuration for mapping functional road classes to zoom values.</div>
+</div>
+<div class="col-first even-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.LookAheadOptions.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior.LookAheadOptions</a></div>
+<div class="col-last even-row-color class-summary class-summary-tab2">
+<div class="block">Defines how the look-ahead point is computed.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="TrackingCameraBehavior.ManeuverModeConfiguration.html" title="class in com.here.sdk.navigation">TrackingCameraBehavior.ManeuverModeConfiguration</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">

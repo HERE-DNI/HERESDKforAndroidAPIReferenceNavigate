@@ -443,6 +443,8 @@ loadScripts(document, 'script');</script>
  Any previous map scene config will be replaced. The loaded scene is cached and so any changes
  made to the scene files on disk might not get reflected on a successive call to this
  function. Instead the reloadScene API can handle such use-cases to force-update the scene.
+ <p>When multiple asynchronous <a href="#loadScene(com.here.sdk.mapview.MapSceneLoadOptions,com.here.sdk.mapview.MapScene.LoadSceneCallback)"><code>loadScene(MapSceneLoadOptions, MapScene.LoadSceneCallback)</code></a> requests get to be executed in the same frame, only the
+ newest one will be applied and the others will get cancelled (completed with <a href="MapError.html#OPERATION_CANCELLED"><code>MapError.OPERATION_CANCELLED</code></a>).
  <p>Map features enabled or disabled using <a href="#enableFeatures(java.util.Map)"><code>enableFeatures(java.util.Map&lt;java.lang.String, java.lang.String&gt;)</code></a>
  and <a href="#disableFeatures(java.util.List)"><code>disableFeatures(java.util.List&lt;java.lang.String&gt;)</code></a> will be reset to defaults for the new
  scene configuration.
@@ -467,6 +469,8 @@ loadScripts(document, 'script');</script>
 <div class="block"><p>Asynchronously loads a map scene described by a specified file in one of the supported
  formats. Any previous map scene config will be replaced.
  <p>When loading the same file again, consider to call <code>reloadScene()</code> instead.
+ <p>When multiple asynchronous <a href="#loadScene(com.here.sdk.mapview.MapSceneLoadOptions,com.here.sdk.mapview.MapScene.LoadSceneCallback)"><code>loadScene(MapSceneLoadOptions, MapScene.LoadSceneCallback)</code></a> requests get to be executed in the same frame, only the
+ newest one will be applied and the others will get cancelled (completed with <a href="MapError.html#OPERATION_CANCELLED"><code>MapError.OPERATION_CANCELLED</code></a>).
  <p>Map features enabled or disabled using <a href="#enableFeatures(java.util.Map)"><code>enableFeatures(java.util.Map&lt;java.lang.String, java.lang.String&gt;)</code></a>
  and <a href="#disableFeatures(java.util.List)"><code>disableFeatures(java.util.List&lt;java.lang.String&gt;)</code></a> will be reset to defaults for the new
  scene configuration.
@@ -496,6 +500,8 @@ loadScripts(document, 'script');</script>
  formats. The style of the HERE watermark matching the map scheme is specified.
  Any previous map scene config will be replaced.
  <p>When loading the same file again, consider to call <code>reloadScene()</code> instead.
+ <p>When multiple asynchronous <a href="#loadScene(com.here.sdk.mapview.MapSceneLoadOptions,com.here.sdk.mapview.MapScene.LoadSceneCallback)"><code>loadScene(MapSceneLoadOptions, MapScene.LoadSceneCallback)</code></a> requests get to be executed in the same frame, only the
+ newest one will be applied and the others will get cancelled (completed with <a href="MapError.html#OPERATION_CANCELLED"><code>MapError.OPERATION_CANCELLED</code></a>).
  <p>Map features enabled or disabled using <a href="#enableFeatures(java.util.Map)"><code>enableFeatures(java.util.Map&lt;java.lang.String, java.lang.String&gt;)</code></a>
  and <a href="#disableFeatures(java.util.List)"><code>disableFeatures(java.util.List&lt;java.lang.String&gt;)</code></a> will be reset to defaults for the new
  scene configuration.
@@ -532,6 +538,8 @@ loadScripts(document, 'script');</script>
  times in the enabled list with different modes, then the feature is considered as requested
  to be enabled, but with an unspecified mode (any of the many specified in the enabled list).
  <p>Any previous map scene config will be replaced. The callback is called on the main thread.
+ <p>When multiple asynchronous <a href="#loadScene(com.here.sdk.mapview.MapSceneLoadOptions,com.here.sdk.mapview.MapScene.LoadSceneCallback)"><code>loadScene(MapSceneLoadOptions, MapScene.LoadSceneCallback)</code></a> requests get to be executed in the same frame, only the
+ newest one will be applied and the others will get cancelled (completed with <a href="MapError.html#OPERATION_CANCELLED"><code>MapError.OPERATION_CANCELLED</code></a>).
  <p>When recreating an activity following a device rotation, it is not necessary
  to call this
  method a second time. The map scheme that was loaded when the map view was

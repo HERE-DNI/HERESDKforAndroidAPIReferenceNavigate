@@ -77,9 +77,13 @@ loadScripts(document, 'script');</script>
 <dd>This is a functional interface and can therefore be used as the assignment target for a lambda expression or method reference.</dd>
 </dl>
 <hr>
-<div class="type-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/FunctionalInterface.html" title="class or interface in java.lang" class="external-link">@FunctionalInterface</a>
+<div class="type-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>
+<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/FunctionalInterface.html" title="class or interface in java.lang" class="external-link">@FunctionalInterface</a>
 </span><span class="modifiers">public interface </span><span class="element-name type-name-label">CalculateRouteCallback</span></div>
-<div class="block"><p>A function which is called by the RoutingEngine after route calculation has completed.
+<div class="deprecation-block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>CalculateRouteResultCallback</code> instead.</div>
+</div>
+<div class="block"><p>A function which is called by the <code>RoutingEngine</code> after route calculation has completed.
  It is always called on the main thread.
  The first argument is the error in case of a failure. It is <code>null</code> for an operation that succeeds.
  The second argument is the calculated routes. It is <code>null</code> in case of an error.</div>
@@ -91,17 +95,19 @@ loadScripts(document, 'script');</script>
 <section class="method-summary" id="method-summary">
 <h2>Method Summary</h2>
 <div id="method-summary-table">
-<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab3" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab3', 3)" class="table-tab">Abstract Methods</button></div>
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab3" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab3', 3)" class="table-tab">Abstract Methods</button><button id="method-summary-table-tab6" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab6', 3)" class="table-tab">Deprecated Methods</button></div>
 <div id="method-summary-table.tabpanel" role="tabpanel" aria-labelledby="method-summary-table-tab0">
 <div class="summary-table three-column-summary">
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#onRouteCalculated(com.here.sdk.routing.RoutingError,java.util.List)" class="member-name-link">onRouteCalculated</a><wbr>(<a href="RoutingError.html" title="enum class in com.here.sdk.routing">RoutingError</a>&nbsp;routingError,
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3 method-summary-table-tab6"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3 method-summary-table-tab6"><code><a href="#onRouteCalculated(com.here.sdk.routing.RoutingError,java.util.List)" class="member-name-link">onRouteCalculated</a><wbr>(<a href="RoutingError.html" title="enum class in com.here.sdk.routing">RoutingError</a>&nbsp;routingError,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Route.html" title="class in com.here.sdk.routing">Route</a>&gt;&nbsp;routeList)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
-<div class="block">A function which is called by the RoutingEngine after route calculation has completed.</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3 method-summary-table-tab6">
+<div class="block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment">Will be removed in v4.31.0.</div>
+</div>
 </div>
 </div>
 </div>
@@ -120,11 +126,15 @@ loadScripts(document, 'script');</script>
 <li>
 <section class="detail" id="onRouteCalculated(com.here.sdk.routing.RoutingError,java.util.List)">
 <h3>onRouteCalculated</h3>
-<div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name">onRouteCalculated</span><wbr><span class="parameters">(@Nullable
+<div class="member-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>
+</span><span class="return-type">void</span>&nbsp;<span class="element-name">onRouteCalculated</span><wbr><span class="parameters">(@Nullable
  <a href="RoutingError.html" title="enum class in com.here.sdk.routing">RoutingError</a>&nbsp;routingError,
  @Nullable
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Route.html" title="class in com.here.sdk.routing">Route</a>&gt;&nbsp;routeList)</span></div>
-<div class="block"><p>A function which is called by the RoutingEngine after route calculation has completed.
+<div class="deprecation-block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment"><p>Will be removed in v4.31.0. Use <code>CalculateRouteResultCallback</code> instead.</div>
+</div>
+<div class="block"><p>A function which is called by the <code>RoutingEngine</code> after route calculation has completed.
  It is always called on the main thread.
  The first argument is the error in case of a failure. It is <code>null</code> for an operation that succeeds.
  The second argument is the calculated routes. It is <code>null</code> in case of an error.</div>

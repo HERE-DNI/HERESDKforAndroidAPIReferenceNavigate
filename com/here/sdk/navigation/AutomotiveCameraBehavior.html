@@ -89,8 +89,8 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
  <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a> for following the vehicle or an <a href="AreaCameraBehavior.html" title="class in com.here.sdk.navigation"><code>AreaCameraBehavior</code></a> for showing
  geographic regions. Can also be deactivated via <a href="#getActiveCameraType()"><code>getActiveCameraType()</code></a> to release control to
  external code.
- <p>Configuration including animation durations, zoom policies, maneuver rules, and per-mode
- tilt/bearing/principal-point profiles is provided via a JSON string and validated at
+ <p>Configuration including animation durations, zoom policies, maneuver rules, look-ahead, and
+ per-mode tilt/bearing/principal-point profiles is provided via a JSON string and validated at
  construction. The <a href="AreaCameraBehavior.html" title="class in com.here.sdk.navigation"><code>AreaCameraBehavior</code></a> anchor is taken from the
  <a href="AutomotiveCameraBehavior.OrientationMode.html#MODE_NORTH_UP"><code>AutomotiveCameraBehavior.OrientationMode.MODE_NORTH_UP</code></a> principal point in the configuration.
  <p><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</div>
@@ -129,7 +129,8 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">AutomotiveCameraBehavior</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new instance with default configuration.</div>
+<div class="block">Creates a new instance with the default configuration, optimized for
+ <a href="CameraBehaviorConfigurator.ScreenOrientation.html#LANDSCAPE"><code>CameraBehaviorConfigurator.ScreenOrientation.LANDSCAPE</code></a>.</div>
 </div>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(java.lang.String)" class="member-name-link">AutomotiveCameraBehavior</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;configJson)</code></div>
 <div class="col-last odd-row-color">
@@ -189,16 +190,6 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Gets the current view rectangle, if it's set.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isLookAheadEnabled()" class="member-name-link">isLookAheadEnabled</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns <code>true</code> when look-ahead is enabled.</div>
-</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isManeuverDetectionEnabled()" class="member-name-link">isManeuverDetectionEnabled</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns true when maneuver detection is enabled.</div>
-</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setActiveCameraType(com.here.sdk.navigation.AutomotiveCameraBehavior.ActiveCameraType)" class="member-name-link">setActiveCameraType</a><wbr>(<a href="AutomotiveCameraBehavior.ActiveCameraType.html" title="enum class in com.here.sdk.navigation">AutomotiveCameraBehavior.ActiveCameraType</a>&nbsp;value)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
@@ -230,16 +221,6 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCameraTransitionMode(com.here.sdk.navigation.CameraTransitionMode)" class="member-name-link">setCameraTransitionMode</a><wbr>(<a href="CameraTransitionMode.html" title="enum class in com.here.sdk.navigation">CameraTransitionMode</a>&nbsp;value)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Sets how the camera starts following the current position when this camera behavior becomes active.</div>
-</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLookAheadEnabled(boolean)" class="member-name-link">setLookAheadEnabled</a><wbr>(boolean&nbsp;value)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Enables or disables look-ahead mode.</div>
-</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setManeuverDetectionEnabled(boolean)" class="member-name-link">setManeuverDetectionEnabled</a><wbr>(boolean&nbsp;value)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Enables or disables maneuver detection.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setMinimumHdLengthInMeters(int)" class="member-name-link">setMinimumHdLengthInMeters</a><wbr>(int&nbsp;value)</code></div>
@@ -288,7 +269,11 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
 <section class="detail" id="&lt;init&gt;()">
 <h3>AutomotiveCameraBehavior</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">AutomotiveCameraBehavior</span>()</div>
-<div class="block"><p>Creates a new instance with default configuration.</div>
+<div class="block"><p>Creates a new instance with the default configuration, optimized for
+ <a href="CameraBehaviorConfigurator.ScreenOrientation.html#LANDSCAPE"><code>CameraBehaviorConfigurator.ScreenOrientation.LANDSCAPE</code></a>. To start from a different
+ default or to tweak individual values, use
+ <a href="CameraBehaviorConfigurator.html#getDefaultCameraConfiguration(com.here.sdk.navigation.CameraBehaviorConfigurator.ScreenOrientation)"><code>CameraBehaviorConfigurator.getDefaultCameraConfiguration(com.here.sdk.navigation.CameraBehaviorConfigurator.ScreenOrientation)</code></a> together with
+ the JSON constructor.</div>
 </section>
 </li>
 <li>
@@ -365,36 +350,6 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
 </section>
 </li>
 <li>
-<section class="detail" id="isManeuverDetectionEnabled()">
-<h3>isManeuverDetectionEnabled</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">isManeuverDetectionEnabled</span>()</div>
-<div class="block"><p>Returns true when maneuver detection is enabled.
- <p>Reactions follow the rules defined in the JSON configuration. The initial
- value is taken from configuration. Changes apply immediately when
- <a href="AutomotiveCameraBehavior.ActiveCameraType.html#TRACKING"><code>AutomotiveCameraBehavior.ActiveCameraType.TRACKING</code></a>, otherwise the next time tracking is activated.
- Defaults to <code>false</code>, unless configured in JSON configuration.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd><p>If enabled, the <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a> reacts to upcoming maneuvers.</dd>
-</dl>
-</section>
-</li>
-<li>
-<section class="detail" id="setManeuverDetectionEnabled(boolean)">
-<h3>setManeuverDetectionEnabled</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setManeuverDetectionEnabled</span><wbr><span class="parameters">(boolean&nbsp;value)</span></div>
-<div class="block"><p>Enables or disables maneuver detection.
- <p>Reactions follow the rules defined in the JSON configuration. The initial
- value is taken from configuration. Changes apply immediately when
- <a href="AutomotiveCameraBehavior.ActiveCameraType.html#TRACKING"><code>AutomotiveCameraBehavior.ActiveCameraType.TRACKING</code></a>, otherwise the next time tracking is activated.
- Defaults to <code>false</code>, unless configured in JSON configuration.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>value</code> - <p>If enabled, the <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a> reacts to upcoming maneuvers.</dd>
-</dl>
-</section>
-</li>
-<li>
 <section class="detail" id="getActiveCameraType()">
 <h3>getActiveCameraType</h3>
 <div class="member-signature"><span class="annotations">@NonNull
@@ -404,7 +359,7 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
  to release control to external code, <a href="AutomotiveCameraBehavior.ActiveCameraType.html#TRACKING"><code>AutomotiveCameraBehavior.ActiveCameraType.TRACKING</code></a> for the
  <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a>, or <a href="AutomotiveCameraBehavior.ActiveCameraType.html#AREA"><code>AutomotiveCameraBehavior.ActiveCameraType.AREA</code></a> to use the most recent framing
  configured via <a href="#setAreaCameraBehaviorVisiblePoints(java.util.List,boolean)"><code>setAreaCameraBehaviorVisiblePoints(java.util.List&lt;com.here.sdk.core.GeoCoordinates&gt;, boolean)</code></a> or <a href="#setAreaCameraBehaviorGeobox(com.here.sdk.core.GeoBox)"><code>setAreaCameraBehaviorGeobox(com.here.sdk.core.GeoBox)</code></a>.
- Defaults to <a href="AutomotiveCameraBehavior.ActiveCameraType.html#NONE"><code>AutomotiveCameraBehavior.ActiveCameraType.NONE</code></a>.</div>
+ Defaults to <a href="AutomotiveCameraBehavior.ActiveCameraType.html#TRACKING"><code>AutomotiveCameraBehavior.ActiveCameraType.TRACKING</code></a>.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><p>The active camera type.</dd>
@@ -421,7 +376,7 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
  to release control to external code, <a href="AutomotiveCameraBehavior.ActiveCameraType.html#TRACKING"><code>AutomotiveCameraBehavior.ActiveCameraType.TRACKING</code></a> for the
  <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a>, or <a href="AutomotiveCameraBehavior.ActiveCameraType.html#AREA"><code>AutomotiveCameraBehavior.ActiveCameraType.AREA</code></a> to use the most recent framing
  configured via <a href="#setAreaCameraBehaviorVisiblePoints(java.util.List,boolean)"><code>setAreaCameraBehaviorVisiblePoints(java.util.List&lt;com.here.sdk.core.GeoCoordinates&gt;, boolean)</code></a> or <a href="#setAreaCameraBehaviorGeobox(com.here.sdk.core.GeoBox)"><code>setAreaCameraBehaviorGeobox(com.here.sdk.core.GeoBox)</code></a>.
- Defaults to <a href="AutomotiveCameraBehavior.ActiveCameraType.html#NONE"><code>AutomotiveCameraBehavior.ActiveCameraType.NONE</code></a>.</div>
+ Defaults to <a href="AutomotiveCameraBehavior.ActiveCameraType.html#TRACKING"><code>AutomotiveCameraBehavior.ActiveCameraType.TRACKING</code></a>.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - <p>The active camera type.</dd>
@@ -459,34 +414,6 @@ implements <a href="CameraBehavior.html" title="interface in com.here.sdk.naviga
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>value</code> - <p>The current orientation mode of the <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a>.</dd>
-</dl>
-</section>
-</li>
-<li>
-<section class="detail" id="isLookAheadEnabled()">
-<h3>isLookAheadEnabled</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">isLookAheadEnabled</span>()</div>
-<div class="block"><p>Returns <code>true</code> when look-ahead is enabled.
- <p>When <code>true</code> and guidance is active, the camera targets a point
- ahead on the route. Behavior is defined in the JSON configuration.
- Defaults to <code>false</code>.</div>
-<dl class="notes">
-<dt>Returns:</dt>
-<dd><p>If enabled, the <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a> will use look-ahead mode.</dd>
-</dl>
-</section>
-</li>
-<li>
-<section class="detail" id="setLookAheadEnabled(boolean)">
-<h3>setLookAheadEnabled</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setLookAheadEnabled</span><wbr><span class="parameters">(boolean&nbsp;value)</span></div>
-<div class="block"><p>Enables or disables look-ahead mode.
- <p>When <code>true</code> and guidance is active, the camera targets a point
- ahead on the route. Behavior is defined in the JSON configuration.
- Defaults to <code>false</code>.</div>
-<dl class="notes">
-<dt>Parameters:</dt>
-<dd><code>value</code> - <p>If enabled, the <a href="TrackingCameraBehavior.html" title="class in com.here.sdk.navigation"><code>TrackingCameraBehavior</code></a> will use look-ahead mode.</dd>
 </dl>
 </section>
 </li>

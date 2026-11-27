@@ -106,29 +106,34 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color">
 <div class="block">Realistic view warning options.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="../navigation/RoadSignWarningOptions.html" title="class in com.here.sdk.navigation">RoadSignWarningOptions</a></code></div>
-<div class="col-second odd-row-color"><code><a href="#roadSignWarningOptions" class="member-name-link">roadSignWarningOptions</a></code></div>
+<div class="col-first odd-row-color"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="../navigation/WarningType.html" title="enum class in com.here.sdk.navigation">WarningType</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#reportAllDetectedWarnings" class="member-name-link">reportAllDetectedWarnings</a></code></div>
 <div class="col-last odd-row-color">
+<div class="block">Determines per <a href="../navigation/WarningType.html" title="enum class in com.here.sdk.navigation"><code>WarningType</code></a> whether all warnings within the notification distance are reported.</div>
+</div>
+<div class="col-first even-row-color"><code><a href="../navigation/RoadSignWarningOptions.html" title="class in com.here.sdk.navigation">RoadSignWarningOptions</a></code></div>
+<div class="col-second even-row-color"><code><a href="#roadSignWarningOptions" class="member-name-link">roadSignWarningOptions</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">A struct that provides road sign warning options.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="../navigation/SafetyCameraWarningOptions.html" title="class in com.here.sdk.navigation">SafetyCameraWarningOptions</a></code></div>
-<div class="col-second even-row-color"><code><a href="#safetyCameraWarningOptions" class="member-name-link">safetyCameraWarningOptions</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="../navigation/SafetyCameraWarningOptions.html" title="class in com.here.sdk.navigation">SafetyCameraWarningOptions</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#safetyCameraWarningOptions" class="member-name-link">safetyCameraWarningOptions</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Safety camera warning options.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="../navigation/SchoolZoneWarningOptions.html" title="class in com.here.sdk.navigation">SchoolZoneWarningOptions</a></code></div>
-<div class="col-second odd-row-color"><code><a href="#schoolZoneWarningOptions" class="member-name-link">schoolZoneWarningOptions</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code><a href="../navigation/SchoolZoneWarningOptions.html" title="class in com.here.sdk.navigation">SchoolZoneWarningOptions</a></code></div>
+<div class="col-second even-row-color"><code><a href="#schoolZoneWarningOptions" class="member-name-link">schoolZoneWarningOptions</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">School zone warning options.</div>
 </div>
-<div class="col-first even-row-color"><code><a href="../navigation/TrafficMergeWarningOptions.html" title="class in com.here.sdk.navigation">TrafficMergeWarningOptions</a></code></div>
-<div class="col-second even-row-color"><code><a href="#trafficMergeWarningOptions" class="member-name-link">trafficMergeWarningOptions</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code><a href="../navigation/TrafficMergeWarningOptions.html" title="class in com.here.sdk.navigation">TrafficMergeWarningOptions</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#trafficMergeWarningOptions" class="member-name-link">trafficMergeWarningOptions</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">A struct that provides traffic merge warning options.</div>
 </div>
-<div class="col-first odd-row-color"><code><a href="../navigation/TruckRestrictionsWarningOptions.html" title="class in com.here.sdk.navigation">TruckRestrictionsWarningOptions</a></code></div>
-<div class="col-second odd-row-color"><code><a href="#truckRestrictionsWarningOptions" class="member-name-link">truckRestrictionsWarningOptions</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code><a href="../navigation/TruckRestrictionsWarningOptions.html" title="class in com.here.sdk.navigation">TruckRestrictionsWarningOptions</a></code></div>
+<div class="col-second even-row-color"><code><a href="#truckRestrictionsWarningOptions" class="member-name-link">truckRestrictionsWarningOptions</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Truck restrictions warning options.</div>
 </div>
 </div>
@@ -258,6 +263,16 @@ loadScripts(document, 'script');</script>
 </span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="LaneDecreaseWarningOptions.html" title="class in com.here.sdk.warner">LaneDecreaseWarningOptions</a></span>&nbsp;<span class="element-name">laneDecreaseWarningOptions</span></div>
 <div class="block"><p>A struct that provides lane decrease warning options.
  Set the options for filtering the lane decrease notifications.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="reportAllDetectedWarnings">
+<h3>reportAllDetectedWarnings</h3>
+<div class="member-signature"><span class="annotations">@NonNull
+</span><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="../navigation/WarningType.html" title="enum class in com.here.sdk.navigation">WarningType</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&gt;</span>&nbsp;<span class="element-name">reportAllDetectedWarnings</span></div>
+<div class="block"><p>Determines per <a href="../navigation/WarningType.html" title="enum class in com.here.sdk.navigation"><code>WarningType</code></a> whether all warnings within the notification distance are reported.
+ When disabled or not set, the next warning of that type is reported only after the previous one has been passed.
+ By default only one warning per type is reported at a time.</div>
 </section>
 </li>
 </ul>
